@@ -37,7 +37,7 @@ eval/        Test harness and results reports
 
 ## Progress
 
-- [ ] Phase 0: Setup
+- [x] Phase 0: Setup
 - [ ] Phase 1: Fictional company and team
 - [ ] Phase 2: Airtable cleanup
 - [ ] Phase 3: Test dataset
