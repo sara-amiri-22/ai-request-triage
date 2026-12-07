@@ -19,29 +19,35 @@ A 15-person company receives 30–50 client requests a day by email and web form
 
 - **n8n** for the workflow
 - **Airtable** as the database
-- **LLM API** with structured (JSON) output
+- **OpenAI API** with structured (JSON) output
+- **Supabase** (Postgres + pgvector) for the knowledge base that replies are grounded in
 - **Gmail** and a **Tally** web form as inputs
+- **Miro** for requirements and architecture diagrams
 - **Python** for data migration and the test harness
 
 ## Repo structure
 
 ```
-docs/        Setup guide, team guide, architecture
-workflows/   Exported n8n workflow JSON files
-prompts/     Versioned prompts
-schemas/     JSON schema the AI output must match
-airtable/    Schema description and before/after screenshots
-test-data/   Fake requests with expected answers
-eval/        Test harness and results reports
+docs/             Requirements, setup, team guide, deployment, credentials, learning log
+docs/status/      Weekly status updates
+docs/miro/        Exported Miro board images
+workflows/        Exported n8n workflow JSON files
+prompts/          Versioned prompts
+schemas/          JSON schema the AI output must match
+airtable/         Schema description and before/after screenshots
+knowledge-base/   Company facts that replies are grounded in
+test-data/        Fake requests with expected answers
+eval/             Test harness and results reports
 ```
 
 ## Progress
 
 - [x] Phase 0: Setup
-- [ ] Phase 1: Fictional company and team
-- [ ] Phase 2: Airtable cleanup
+- [ ] Phase 1: Company, requirements and knowledge base
+- [ ] Phase 2: Airtable cleanup and knowledge base search
 - [ ] Phase 3: Test dataset
-- [ ] Phase 4: Pipeline
-- [ ] Phase 5: Reliability
+- [ ] Phase 4: Pipeline and deployment
+- [ ] Phase 5: Reliability and grounding
+- [ ] Phase 5B: Team assistant agent
 - [ ] Phase 6: Testing and results
-- [ ] Phase 7: Docs and demo
+- [ ] Phase 7: Docs, walkthrough and sign-off
